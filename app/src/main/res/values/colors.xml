@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fondo_pantalla">#17623B</color>
+    <color name="fondo_tarjeta">#2E8B57</color>
+    <color name="borde_tarjeta">#17623B</color>
+    <color name="fondo_pildora">#32CD32</color>
+    <color name="verde_uteq">#17623B</color>
+    <color name="dorado_uteq">#C79B16</color>
+    <color name="texto_titulo">#FFFFFF</color>
+    <color name="texto_principal">#FFFFFF</color>
+    <color name="texto_secundario">#FFFFFF</color>
+</resources>

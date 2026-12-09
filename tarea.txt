@@ -1,0 +1,5 @@
+Mantener intacta la funcionalidad original de la app pero rediseñar la interfaz y refactorizar el código para evitar similitud excesiva:
+1. En colors.xml y themes.xml: cambiar la paleta de colores a un estilo moderno y limpio con buen contraste, usando tarjetas redondeadas y márgenes cómodos en el layout.
+2. En strings.xml: cambiar app_name y los textos visibles por redacción propia en español manteniendo su sentido.
+3. En los archivos XML y Kotlin: renombrar variables, métodos privados e IDs con prefijos propios (como tv_, btn_, et_, card_) actualizando todas sus referencias y agregando comentarios breves propios.
+4. No borrar dependencias ni configuraciones necesarias para compilar.
